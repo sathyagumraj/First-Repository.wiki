@@ -1,6 +1,6 @@
 # Table of contents
-1. [My Topic Title] (#Welcome-to-Sathya-Pradeep-Gumraj-First-Wiki-Page)
-2. [My Topic Subtitle] (##-What-is-my-profile ?)
+1. [My Topic Title](#Welcome-to-Sathya-Pradeep-Gumraj-First-Wiki-Page)
+2. [What is my profile?](#What-is-my-profile-?)
 
 # Welcome to Sathya Pradeep Gumraj First Wiki Page
 ## What is my profile ?
